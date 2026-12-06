@@ -1,7 +1,7 @@
 {
-  "version": "1.2.1",
+  "version": "1.3.0",
   "url": "https://bobsnarimix4-cell.github.io/pecma/index.html.enc",
-  "hash": "0a7bc567353f19d00fb1f7065a97aeb1a90f894b17352b7c6b9971af62174476",
-  "changelog": "Mise à jour PECMA v1.2.1",
-  "signature": "MEQCIAJXxEDjUFDTMBpCwrZc+cfgsO3Rf20DuS4PS0/aLqiPAiAIrSSQnngRYAYKX7REJpO8spEZsO3E5k/u6vBNcNRUtw=="
+  "hash": "685ce508f70679e156b674e7d2bd28f7d1a6183c0c1c591f6e1a2ba4a11d62a1",
+  "changelog": "Mise à jour PECMA v1.3.0",
+  "signature": "MEUCICjSt6jzRT83m53Zt1NjB6Fk0MQa7orOxYxPuEbsdtDnAiEArU8JhF/5STdMb0az8fx1kwaxszhZyTzK4Ni7pj3w0bo="
 }
